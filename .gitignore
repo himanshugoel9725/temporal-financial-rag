@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large binary files (FAISS indices)
+*.faiss
+
+# PDF source documents (too large for git)
+data/*.pdf
+
+# Vision cache (can be regenerated, costs $$ to re-run though)
+# Uncomment the next line if you do NOT want to track cached text
+# output/vision_texts/
+
+# Byte-compiled
+*.egg-info/
+dist/
+build/

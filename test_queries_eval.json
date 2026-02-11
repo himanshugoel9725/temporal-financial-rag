@@ -1,0 +1,30 @@
+[
+    {
+        "question": "What are the KYC norms for individual accounts as of March 2022?",
+        "expected_keywords": ["CKYCR", "e-KYC", "CDD", "OTP based", "self-declaration"]
+    },
+    {
+        "question": "What is the limit for LRS remittances without PAN requirement?",
+        "expected_keywords": ["50,000", "PAN", "Income Tax"]
+    },
+    {
+        "question": "Was the 2016 KYC Master Direction still in force in 2022?",
+        "expected_keywords": ["2016", "Master Direction", "in force", "updated"]
+    },
+    {
+        "question": "Which FEMA circular was superseded in January 2020?",
+        "expected_keywords": ["superseded", "FEMA", "January 2020"]
+    },
+    {
+        "question": "What changes were made to the KYC norms in May 2021 update?",
+        "expected_keywords": ["self-declaration", "OTP", "e-KYC", "Business Correspondent"]
+    },
+    {
+        "question": "What does paragraph 23 of the 2016 KYC Master Direction say?",
+        "expected_keywords": ["paragraph 23", "2016", "Master Direction"]
+    },
+    {
+        "question": "What were the key amendments in ECB guidelines between 2019 and 2023?",
+        "expected_keywords": ["ECB", "guidelines", "2020", "2023"]
+    }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "doc_id": "APDIR_18_2019",
+    "title": "External Commercial Borrowing Circular",
+    "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+    "effective_date": "2019-03-13",
+    "status": "superseded",
+    "supersedes": [],
+    "superseded_by": ["APDIR_24_2021"]
+  },
+  {
+    "doc_id": "MD_KYC_2015",
+    "title": "KYC Master Direction",
+    "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+    "effective_date": "2015-12-31",
+    "status": "active",
+    "supersedes": [],
+    "superseded_by": []
+  },
+  {
+    "doc_id": "MD_PSL_2023",
+    "title": "Priority Sector Lending Master Direction",
+    "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.txt",
+    "effective_date": "2023-07-01",
+    "status": "active",
+    "supersedes": ["MD_PSL_2016"],
+    "superseded_by": []
+  },
+  {
+    "doc_id": "NBFC_NonDeposit_2020",
+    "title": "NBFC Non-Deposit Taking Guidelines",
+    "source_pdf": "MSN2101201955C8614755C3484DBA9AFD672967EC68.txt",
+    "effective_date": "2020-04-01",
+    "status": "active",
+    "supersedes": [],
+    "superseded_by": []
+  },
+  {
+    "doc_id": "Loan_Advances_Restrictions_2021",
+    "title": "Statutory Restrictions on Loans and Advances",
+    "source_pdf": "NT1428F92B2AAA61D4BDDBF00E9E3904093CA.txt",
+    "effective_date": "2021-10-01",
+    "status": "active",
+    "supersedes": [],
+    "superseded_by": []
+  }
+]
