@@ -1,0 +1,365 @@
+[
+  {
+    "question": "What are the KYC norms for individual accounts as of March 2022?",
+    "expected_keywords": [
+      "CKYCR",
+      "e-KYC",
+      "CDD",
+      "OTP based",
+      "self-declaration"
+    ],
+    "found_keywords": [],
+    "missing_keywords": [
+      "CKYCR",
+      "e-KYC",
+      "CDD",
+      "OTP based",
+      "self-declaration"
+    ],
+    "coverage": 0.0,
+    "temporal_anchor": "2022-03-11T00:00:00",
+    "answer": "I'm sorry, but the provided context chunks do not contain specific information about the KYC norms for individual accounts as of March 2022.",
+    "sources": {
+      "[1]": {
+        "chunk_id": "MD_KYC_2015_3315",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "MD_KYC_2015_3282",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "MD_KYC_2015_4523",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "MD_KYC_2015_4501",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "MD_KYC_2015_3137",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  },
+  {
+    "question": "What is the limit for LRS remittances without PAN requirement?",
+    "expected_keywords": [
+      "50,000",
+      "PAN",
+      "Income Tax"
+    ],
+    "found_keywords": [
+      "PAN"
+    ],
+    "missing_keywords": [
+      "50,000",
+      "Income Tax"
+    ],
+    "coverage": 0.3333333333333333,
+    "temporal_anchor": null,
+    "answer": "The limit for LRS remittances without PAN requirement is USD 1,000 or equivalent into the account and a cap of rupees fifty thousand [1][2].",
+    "sources": {
+      "[1]": {
+        "chunk_id": "MD_KYC_2015_3714",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "MD_KYC_2015_3706",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "MD_KYC_2015_4980",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "MD_KYC_2015_4989",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "MD_KYC_2015_860",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  },
+  {
+    "question": "Was the 2016 KYC Master Direction still in force in 2022?",
+    "expected_keywords": [
+      "2016",
+      "Master Direction",
+      "in force",
+      "updated"
+    ],
+    "found_keywords": [
+      "2016",
+      "Master Direction",
+      "in force"
+    ],
+    "missing_keywords": [
+      "updated"
+    ],
+    "coverage": 0.75,
+    "temporal_anchor": "2016-02-11T00:00:00",
+    "answer": "The provided context does not contain information about whether the 2016 KYC Master Direction was still in force in 2022.",
+    "sources": {
+      "[1]": {
+        "chunk_id": "MD_KYC_2015_106",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "MD_KYC_2015_026",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "MD_KYC_2015_4451",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "MD_KYC_2015_4459",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "MD_KYC_2015_3315",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  },
+  {
+    "question": "Which FEMA circular was superseded in January 2020?",
+    "expected_keywords": [
+      "superseded",
+      "FEMA",
+      "January 2020"
+    ],
+    "found_keywords": [
+      "superseded",
+      "FEMA",
+      "January 2020"
+    ],
+    "missing_keywords": [],
+    "coverage": 1.0,
+    "temporal_anchor": "2020-01-11T00:00:00",
+    "answer": "I'm sorry, but the information provided does not specify which FEMA circular was superseded in January 2020.",
+    "sources": {
+      "[1]": {
+        "chunk_id": "APDIR_18_2019_046",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2019-03-01",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "APDIR_18_2019_052",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2019-03-01",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "APDIR_18_2019_040",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2000-05-03",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "APDIR_18_2019_032",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2000-05-03",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "MD_KYC_2015_8704",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  },
+  {
+    "question": "What changes were made to the KYC norms in May 2021 update?",
+    "expected_keywords": [
+      "self-declaration",
+      "OTP",
+      "e-KYC",
+      "Business Correspondent"
+    ],
+    "found_keywords": [],
+    "missing_keywords": [
+      "self-declaration",
+      "OTP",
+      "e-KYC",
+      "Business Correspondent"
+    ],
+    "coverage": 0.0,
+    "temporal_anchor": "2021-05-11T00:00:00",
+    "answer": "I'm sorry, but the provided context chunks do not contain any information about changes made to the KYC norms in the May 2021 update. Please provide the relevant information or context for a comprehensive answer.",
+    "sources": {
+      "[1]": {
+        "chunk_id": "MD_KYC_2015_3137",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "MD_KYC_2015_3146",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "MD_KYC_2015_3315",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "MD_KYC_2015_4523",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "MD_KYC_2015_4501",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  },
+  {
+    "question": "What does paragraph 23 of the 2016 KYC Master Direction say?",
+    "expected_keywords": [
+      "paragraph 23",
+      "2016",
+      "Master Direction"
+    ],
+    "found_keywords": [
+      "paragraph 23",
+      "2016",
+      "Master Direction"
+    ],
+    "missing_keywords": [],
+    "coverage": 1.0,
+    "temporal_anchor": null,
+    "answer": "I'm sorry, but the specific content of paragraph 23 of the 2016 KYC Master Direction is not provided in the context chunks.",
+    "sources": {
+      "[1]": {
+        "chunk_id": "MD_KYC_2015_026",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "MD_KYC_2015_106",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "MD_KYC_2015_4451",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "MD_KYC_2015_4459",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "MD_KYC_2015_771",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  },
+  {
+    "question": "What were the key amendments in ECB guidelines between 2019 and 2023?",
+    "expected_keywords": [
+      "ECB",
+      "guidelines",
+      "2020",
+      "2023"
+    ],
+    "found_keywords": [
+      "ECB",
+      "guidelines",
+      "2023"
+    ],
+    "missing_keywords": [
+      "2020"
+    ],
+    "coverage": 0.75,
+    "temporal_anchor": "2019-02-11T00:00:00",
+    "answer": "I'm sorry, but the provided context does not contain specific information about the key amendments in ECB (External Commercial Borrowings) guidelines between 2019 and 2023. Please provide more relevant information.",
+    "sources": {
+      "[1]": {
+        "chunk_id": "MD_PSL_2023_4158",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.txt",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "MD_PSL_2023_4171",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.txt",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "MD_KYC_2015_5639",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2023-03-15",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "MD_KYC_2015_5653",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.txt",
+        "effective_date": "2023-03-15",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "MD_PSL_2023_4312",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.txt",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  }
+]
