@@ -26,5 +26,9 @@
     {
         "question": "What were the key amendments in ECB guidelines between 2019 and 2023?",
         "expected_keywords": ["ECB", "guidelines", "2020", "2023"]
+    },
+    {
+        "question": "What are the VRR investment requirements for FPIs in debt markets as of October 2022?",
+        "expected_keywords": ["VRR", "FPI", "retention", "Committed Portfolio Size", "allotment"]
     }
 ]
