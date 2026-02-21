@@ -6,7 +6,17 @@
     "effective_date": "2019-03-13",
     "status": "superseded",
     "supersedes": [],
-    "superseded_by": ["APDIR_24_2021"]
+    "superseded_by": ["APDIR_24_2021"],
+    "superseded_on": "2021-10-01"
+  },
+  {
+    "doc_id": "APDIR_24_2021",
+    "title": "External Commercial Borrowing Circular (Updated)",
+    "source_pdf": null,
+    "effective_date": "2021-10-01",
+    "status": "active",
+    "supersedes": ["APDIR_18_2019"],
+    "superseded_by": []
   },
   {
     "doc_id": "MD_KYC_2015",
