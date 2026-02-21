@@ -1,8 +1,8 @@
-Question	Temporal Anchor	Coverage (ON)	Coverage (OFF)	Δ Coverage	Contaminated Chunks (OFF)	Found (ON)	Found (OFF)	Missing (ON)	Missing (OFF)
-What are the KYC norms for individual accounts as of March 2022?	2022-03-21T00:00:00	100%	80%	+20%	0	CKYCR; e-KYC; CDD; OTP based; self-declaration	CKYCR; e-KYC; CDD; self-declaration		OTP based
-What is the limit for LRS remittances without PAN requirement?		67%	67%	0%	0	PAN; Income Tax	PAN; Income Tax	50,000	50,000
-Was the 2016 KYC Master Direction still in force in 2022?	2016-02-21T00:00:00	75%	75%	0%	0	2016; Master Direction; in force	2016; Master Direction; in force	updated	updated
-Which FEMA circular was superseded in January 2020?	2020-01-21T00:00:00	100%	100%	0%	0	superseded; FEMA; January 2020	superseded; FEMA; January 2020		
-What changes were made to the KYC norms in May 2021 update?	2021-05-21T00:00:00	100%	100%	0%	0	self-declaration; OTP; e-KYC; Business Correspondent	self-declaration; OTP; e-KYC; Business Correspondent		
-What does paragraph 23 of the 2016 KYC Master Direction say?		100%	100%	0%	0	paragraph 23; 2016; Master Direction	paragraph 23; 2016; Master Direction		
-What were the key amendments in ECB guidelines between 2019 and 2023?	2019-02-21T00:00:00	100%	100%	0%	0	ECB; guidelines; 2020; 2023	ECB; guidelines; 2020; 2023		
+Question	Temporal Anchor	Coverage (ON)	Coverage (OFF)	Δ Coverage	TRCR-K Before (ON)	TRCR-N After (ON)	TRCR-K (OFF)	TRCR-N (OFF)	Found (ON)	Found (OFF)	Missing (ON)	Missing (OFF)
+What are the KYC norms for individual accounts as of March 2022?	2022-03-21T00:00:00	100%	80%	+20%	0%	0%	0%	0%	CKYCR; e-KYC; CDD; OTP based; self-declaration	CKYCR; e-KYC; CDD; self-declaration		OTP based
+What is the limit for LRS remittances without PAN requirement?		67%	67%	0%	0%	0%	0%	0%	PAN; Income Tax	PAN; Income Tax	50,000	50,000
+Was the 2016 KYC Master Direction still in force in 2022?	2016-02-21T00:00:00	75%	50%	+25%	0%	0%	0%	0%	2016; Master Direction; in force	2016; Master Direction	updated	in force; updated
+Which FEMA circular was superseded in January 2020?	2020-01-21T00:00:00	100%	100%	0%	0%	0%	0%	0%	superseded; FEMA; January 2020	superseded; FEMA; January 2020		
+What changes were made to the KYC norms in May 2021 update?	2021-05-21T00:00:00	100%	100%	0%	0%	0%	0%	0%	self-declaration; OTP; e-KYC; Business Correspondent	self-declaration; OTP; e-KYC; Business Correspondent		
+What does paragraph 23 of the 2016 KYC Master Direction say?		100%	100%	0%	0%	0%	0%	0%	paragraph 23; 2016; Master Direction	paragraph 23; 2016; Master Direction		
+What were the key amendments in ECB guidelines between 2019 and 2023?	2019-02-21T00:00:00	100%	100%	0%	0%	0%	0%	0%	ECB; guidelines; 2020; 2023	ECB; guidelines; 2020; 2023		

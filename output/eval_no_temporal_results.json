@@ -19,7 +19,7 @@
     ],
     "coverage": 0.8,
     "temporal_anchor": "2022-03-21T00:00:00",
-    "answer": "The Know Your Customer (KYC) norms for individual accounts as of March 2022 require that KYC information be captured and shared with the Central KYC Records Registry (CKYCR) [1]. This applies to all new individual accounts opened on or after January 1, 2017, for Scheduled Commercial Banks (SCBs), and on or after April 1, 2017, for other regulatory entities (REs) [1].\n\nKYC records should be updated periodically, with the frequency depending on the risk level of the customer. High-risk customers should be updated every two years, medium-risk customers every eight years, and low-risk customers every ten years [2]. If there is no change in the KYC information, a self-declaration from the customer can be obtained [2].\n\nAccounts opened using One Time Password (OTP) based e-KYC are not allowed for more than one year unless identification as per the specified paragraphs is carried out. If the Customer Due Diligence (CDD) procedure is not completed within a year, deposit accounts should be closed immediately [3].\n\nFor customers who were minors at the time of account opening, fresh photographs should be obtained when they become major, and it should be ensured that CDD documents as per the current CDD standards are available [4].\n\nSmall accounts are subject to certain conditions, including obtaining a self-attested photograph from the customer, opening accounts only at Core Banking Solution (CBS) linked branches or where manual monitoring is possible, and ensuring that stipulated monthly and annual limits on transactions and balance requirements are not breached [5].",
+    "answer": "The Know Your Customer (KYC) norms for individual accounts as of March 2022 include the following:\n\n1. Regulatory Entities (REs) are required to capture and share KYC information with the Central KYC Records Registry (CKYCR) for all new individual accounts opened on or after January 1, 2017. This information is uploaded in a phased manner [1].\n\n2. REs are also required to update the KYC data for accounts opened prior to the above-mentioned date at the time of periodic updation or earlier, when the updated KYC information is obtained/received from the customer [1].\n\n3. Periodic updation of KYC is carried out at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every ten years for low-risk customers from the date of opening of the account/last KYC updation [2].\n\n4. In case of no change in the KYC information, a self-declaration from the customer is obtained through various channels such as email, mobile number, ATMs, digital channels, letter, etc. [2].\n\n5. Accounts opened using One Time Password (OTP) based e-KYC are not allowed for more than one year unless identification as per specific paragraphs is carried out. If the Customer Due Diligence (CDD) procedure is not completed within a year, deposit accounts are closed immediately [3].\n\n6. Banks can use Business Correspondents (BC) for updation/periodic updation of KYC. Self-declaration from the customer in case of no change in KYC information or change only in the address details may be obtained through an authorized BC of the bank [4].\n\n7. For customers who were minors at the time of opening the account, fresh photographs are obtained when they become major and it is ensured that CDD documents as per the current CDD standards are available with the REs [4].\n\n8. Small accounts are subject to certain conditions such as obtaining a self-attested photograph from the customer, ensuring that the stipulated monthly and annual limits on aggregate of transactions and balance requirements in such accounts are not breached, and the account remaining operational initially for a period of twelve months which can be extended for a further period of twelve months, provided the account holder applies and furnishes evidence of having applied for any of the Officially Valid Documents (OVDs) during the first twelve months of the opening of the said account [5].",
     "sources": {
       "[1]": {
         "chunk_id": "eaba726d46c5",
@@ -82,10 +82,44 @@
         "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
         "effective_date": "2015-12-31",
         "superseded_on": null
+      },
+      {
+        "chunk_id": "0e01e81d821a",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "e0b7bfd8bdeb",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "84355f4aec92",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "187fbc18884c",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "eabbf444b7ed",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
       }
     ],
-    "contamination_count": 0,
-    "contaminated_chunks": [],
+    "contamination_topk": 0,
+    "contamination_topn": 0,
+    "contaminated_chunks_topk": [],
+    "contaminated_chunks_topn": [],
+    "trcr_topk": 0.0,
+    "trcr_topn": 0.0,
     "pipeline": "semantic_no_temporal_filtering"
   },
   {
@@ -104,7 +138,7 @@
     ],
     "coverage": 0.6666666666666666,
     "temporal_anchor": null,
-    "answer": "The limit for LRS remittances without the requirement of a Permanent Account Number (PAN) is not explicitly mentioned in the provided context. However, it is stated that the PAN or equivalent e-document thereof of customers should be obtained and verified while undertaking transactions as per the provisions of Income Tax Rule 114B applicable to banks [1]. This suggests that a PAN is generally required for such transactions. For transactions involving rupees fifty thousand and above, the PAN given by the account-based as well as walk-in customers must be obtained and verified [1]. For accounts opened by Non-Banking Finance Companies (NBFCs) where the customer cannot produce documents, the total credit in all the accounts taken together shall not exceed rupees one lakh in a year [3].",
+    "answer": "The limit for LRS remittances without the requirement of a Permanent Account Number (PAN) is not explicitly mentioned in the provided context. However, it is stated that the PAN or equivalent e-document of customers should be obtained and verified while undertaking transactions as per the provisions of Income Tax Rule 114B applicable to banks [1]. Furthermore, the identity and address of the customer should be verified for transactions above rupees fifty thousand [1]. In the case of small accounts, the total credit in all the accounts taken together should not exceed rupees one lakh in a year [2]. For accounts opened by Non-Banking Finance Companies (NBFCs), the balances in all their accounts taken together should not exceed rupees fifty thousand at any point of time [3].",
     "sources": {
       "[1]": {
         "chunk_id": "3b2ee1384392",
@@ -167,10 +201,44 @@
         "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
         "effective_date": "2015-12-31",
         "superseded_on": null
+      },
+      {
+        "chunk_id": "971e6fb37ca1",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "868d6db219e3",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "fd6c2afc0e53",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.pdf",
+        "effective_date": "2019-03-13",
+        "superseded_on": "2021-10-01"
+      },
+      {
+        "chunk_id": "0c43c2427e0f",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "0e648889d106",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
       }
     ],
-    "contamination_count": 0,
-    "contaminated_chunks": [],
+    "contamination_topk": 0,
+    "contamination_topn": 0,
+    "contaminated_chunks_topk": [],
+    "contaminated_chunks_topn": [],
+    "trcr_topk": 0.0,
+    "trcr_topn": 0.0,
     "pipeline": "semantic_no_temporal_filtering"
   },
   {
@@ -183,15 +251,15 @@
     ],
     "found_keywords": [
       "2016",
-      "Master Direction",
-      "in force"
+      "Master Direction"
     ],
     "missing_keywords": [
+      "in force",
       "updated"
     ],
-    "coverage": 0.75,
+    "coverage": 0.5,
     "temporal_anchor": "2016-02-21T00:00:00",
-    "answer": "The context provided does not contain specific information about whether the 2016 KYC Master Direction was still in force in 2022.",
+    "answer": "The context provided does not contain specific information about the status of the 2016 KYC Master Direction in 2022.",
     "sources": {
       "[1]": {
         "chunk_id": "533b7317edfd",
@@ -254,10 +322,44 @@
         "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
         "effective_date": "2015-12-31",
         "superseded_on": null
+      },
+      {
+        "chunk_id": "eabbf444b7ed",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "b5f1fb33979d",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "f547dbbc1a95",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "e0b7bfd8bdeb",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "d452c1fbae07",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
       }
     ],
-    "contamination_count": 0,
-    "contaminated_chunks": [],
+    "contamination_topk": 0,
+    "contamination_topn": 0,
+    "contaminated_chunks_topk": [],
+    "contaminated_chunks_topn": [],
+    "trcr_topk": 0.0,
+    "trcr_topn": 0.0,
     "pipeline": "semantic_no_temporal_filtering"
   },
   {
@@ -275,7 +377,7 @@
     "missing_keywords": [],
     "coverage": 1.0,
     "temporal_anchor": "2020-01-21T00:00:00",
-    "answer": "The FEMA circular that was superseded in January 2020 is not mentioned in the provided context. Please provide the relevant information to assist you better.",
+    "answer": "The FEMA circular that was superseded in January 2020 is not explicitly mentioned in the provided context chunks.",
     "sources": {
       "[1]": {
         "chunk_id": "533b7317edfd",
@@ -338,10 +440,44 @@
         "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
         "effective_date": "2015-12-31",
         "superseded_on": null
+      },
+      {
+        "chunk_id": "cb525f2d1865",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "eabbf444b7ed",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "971e6fb37ca1",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "042d157b13e7",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "4e87c5c056fc",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
       }
     ],
-    "contamination_count": 0,
-    "contaminated_chunks": [],
+    "contamination_topk": 0,
+    "contamination_topn": 0,
+    "contaminated_chunks_topk": [],
+    "contaminated_chunks_topn": [],
+    "trcr_topk": 0.0,
+    "trcr_topn": 0.0,
     "pipeline": "semantic_no_temporal_filtering"
   },
   {
@@ -361,7 +497,7 @@
     "missing_keywords": [],
     "coverage": 1.0,
     "temporal_anchor": "2021-05-21T00:00:00",
-    "answer": "The changes made to the KYC norms in May 2021 update include:\n\n1. For individuals, if there is no change in KYC information, a self-declaration from the customer is required. This can be obtained through various means such as the customer's registered email-id or mobile number, ATMs, digital channels, or letter [1]. \n\n2. If there is a change in the address details of the customer, a self-declaration of the new address is required. The declared address must be verified within two months [1].\n\n3. Banks can use Business Correspondents (BC) for the updation/periodic updation of KYC. The bank should enable its BC systems for recording these self-declarations and supporting documents in electronic form [1][4].\n\n4. Aadhaar OTP based e-KYC in non-face to face mode can be used for updation/periodic updation [2][4].\n\n5. For customers other than individuals, if there is no change in KYC information, a self-declaration is required. If there is a change in KYC information, the KYC process equivalent to that applicable for onboarding a new customer must be undertaken [2].\n\n6. The KYC documents of the customer as per the current CDD standards must be available. If the validity of the CDD documents has expired at the time of periodic updation of KYC, the KYC process equivalent to that applicable for onboarding a new customer must be undertaken [2].\n\n7. The customer's PAN details, if available, must be verified from the database of the issuing authority at the time of periodic updation of KYC [2].\n\n8. REs must capture the KYC information for sharing with the CKYCR in the manner mentioned in the Rules, as per the KYC templates prepared for \u2018Individuals\u2019 and \u2018Legal Entities\u2019 (LEs) [3].\n\n9. REs must upload/update the KYC data pertaining to accounts of individual customers and LEs at the time of periodic updation [3][5].\n\n10. REs must ensure that during periodic updation, the customers are migrated to the current CDD standard [5].\n\n11. For the purpose of establishing an account-based relationship, updation/ periodic updation or for verification of identity of a customer, the RE must seek the KYC Identifier from the customer or retrieve the KYC Identifier, if available, from the CKYCR [5].",
+    "answer": "The changes made to the KYC norms in the May 2021 update include:\n\n1. For individuals, if there is no change in the KYC information, a self-declaration from the customer is required. This can be obtained through various means such as the customer's registered email, mobile number, ATMs, digital channels, etc. In case of a change in address, a self-declaration of the new address is required, which needs to be verified within two months [1].\n\n2. Banks can use Business Correspondents (BC) for the updation/periodic updation of KYC. The bank should enable its BC systems for recording these self-declarations and supporting documents in electronic form in the bank\u2019s systems [1][4].\n\n3. Aadhaar OTP based e-KYC in non-face to face mode can be used for updation/periodic updation [2][4].\n\n4. For customers other than individuals, if there is no change in the KYC information, a self-declaration is required. In case of a change in KYC information, the KYC process equivalent to that applicable for onboarding a new customer is undertaken [2].\n\n5. Additional measures include ensuring that the KYC documents of the customer as per the current CDD standards are available, verifying customer\u2019s PAN details from the database of the issuing authority at the time of periodic updation of KYC, and providing acknowledgment to the customer mentioning the date of receipt of the relevant document(s) [2].\n\n6. REs are required to capture the KYC information for sharing with the CKYCR in the manner mentioned in the Rules, as per the KYC templates prepared for \u2018Individuals\u2019 and \u2018Legal Entities\u2019 (LEs) [3].\n\n7. REs are required to upload/update the KYC data pertaining to accounts of individual customers and LEs at the time of periodic updation or earlier, when the updated KYC information is obtained/received from the customer [3].\n\n8. REs are required to ensure that during periodic updation, the customers are migrated to the current CDD standard [5].",
     "sources": {
       "[1]": {
         "chunk_id": "0e01e81d821a",
@@ -424,10 +560,44 @@
         "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
         "effective_date": "2015-12-31",
         "superseded_on": null
+      },
+      {
+        "chunk_id": "d452c1fbae07",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "13c9091929de",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "187fbc18884c",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "84355f4aec92",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "0e648889d106",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
       }
     ],
-    "contamination_count": 0,
-    "contaminated_chunks": [],
+    "contamination_topk": 0,
+    "contamination_topn": 0,
+    "contaminated_chunks_topk": [],
+    "contaminated_chunks_topn": [],
+    "trcr_topk": 0.0,
+    "trcr_topn": 0.0,
     "pipeline": "semantic_no_temporal_filtering"
   },
   {
@@ -445,7 +615,7 @@
     "missing_keywords": [],
     "coverage": 1.0,
     "temporal_anchor": null,
-    "answer": "I'm sorry, but the information provided does not include paragraph 23 of the 2016 KYC Master Direction. The context provided includes paragraphs 24, 25, 26, and other non-sequential sections, but paragraph 23 is not mentioned.",
+    "answer": "I'm sorry, but the provided context does not include information on paragraph 23 of the 2016 KYC Master Direction.",
     "sources": {
       "[1]": {
         "chunk_id": "e0b7bfd8bdeb",
@@ -508,10 +678,44 @@
         "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
         "effective_date": "2015-12-31",
         "superseded_on": null
+      },
+      {
+        "chunk_id": "43c653e8197f",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "f547dbbc1a95",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "29b6e056c376",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "eaba726d46c5",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "0e648889d106",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
       }
     ],
-    "contamination_count": 0,
-    "contaminated_chunks": [],
+    "contamination_topk": 0,
+    "contamination_topn": 0,
+    "contaminated_chunks_topk": [],
+    "contaminated_chunks_topn": [],
+    "trcr_topk": 0.0,
+    "trcr_topn": 0.0,
     "pipeline": "semantic_no_temporal_filtering"
   },
   {
@@ -531,7 +735,7 @@
     "missing_keywords": [],
     "coverage": 1.0,
     "temporal_anchor": "2019-02-21T00:00:00",
-    "answer": "The key amendments in ECB guidelines between 2019 and 2023 include:\n\n1. In April 2020, the face value of securities acquired under the SLF-MF and kept in the HTM category were not to be reckoned for computation of adjusted net bank credit (ANBC) for the purpose of determining priority sector targets/sub-targets [1].\n\n2. In April 2020, the regulatory benefits announced under the SLF-MF scheme were extended to all banks, irrespective of whether they avail funding from the Reserve Bank or deploy their own resources under the scheme [1].\n\n3. In May 2021, an on-tap liquidity window of \u20b950,000 crore with tenors of up to three years at the repo rate till March 31, 2022 was opened to boost provision of immediate liquidity for ramping up COVID-related healthcare infrastructure and services in the country [1].\n\n4. In June 2021, a separate liquidity window of \u20b915,000 crore with tenors of up to three years at the repo rate till March 31, 2022 was opened for certain contact-intensive sectors [1].\n\n5. All Scheduled Commercial Banks were permitted to co-lend with all registered Non-Banking Financial Companies (including Housing Finance Companies) for lending to the priority sector [2].\n\n6. In terms of the press release 2019-2020/2237 dated April 17, 2020 notifying the TLTRO 2.0 scheme, banks were allowed to exclude the face value of such securities kept in the HTM category from computation of adjusted net bank credit (ANBC) for the purpose of determining priority sector targets/sub-targets [2].",
+    "answer": "The key amendments in the ECB guidelines between 2019 and 2023 include:\n\n1. In April 2020, the face value of securities acquired under the SLF-MF and kept in the HTM category was not to be reckoned for computation of adjusted net bank credit (ANBC) for the purpose of determining priority sector targets/sub-targets [1].\n\n2. In April 2020, the regulatory benefits announced under the SLF-MF scheme were extended to all banks, irrespective of whether they avail funding from the Reserve Bank or deploy their own resources under the scheme [1].\n\n3. In May 2021, an on-tap liquidity window of \u20b950,000 crore with tenors of up to three years at the repo rate till March 31, 2022 was opened to boost provision of immediate liquidity for ramping up COVID-related healthcare infrastructure and services in the country [1].\n\n4. In June 2021, a separate liquidity window of \u20b915,000 crore with tenors of up to three years at the repo rate till March 31, 2022 was opened for certain contact-intensive sectors [1].\n\n5. In November 2020, all Scheduled Commercial Banks were permitted to co-lend with all registered Non-Banking Financial Companies (including Housing Finance Companies) for lending to the priority sector [2].\n\n6. In April 2020, banks were allowed to exclude the face value of such securities kept in the HTM category from computation of adjusted net bank credit (ANBC) for the purpose of determining priority sector targets/sub-targets under the TLTRO 2.0 scheme [2].",
     "sources": {
       "[1]": {
         "chunk_id": "971e6fb37ca1",
@@ -594,10 +798,44 @@
         "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
         "effective_date": "2015-12-31",
         "superseded_on": null
+      },
+      {
+        "chunk_id": "a74726cbc7b1",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "2cb609512af1",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "191c7bd51b93",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "8b1c79080d93",
+        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.pdf",
+        "effective_date": "2023-07-01",
+        "superseded_on": null
+      },
+      {
+        "chunk_id": "0e648889d106",
+        "source_pdf": "MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+        "effective_date": "2015-12-31",
+        "superseded_on": null
       }
     ],
-    "contamination_count": 0,
-    "contaminated_chunks": [],
+    "contamination_topk": 0,
+    "contamination_topn": 0,
+    "contaminated_chunks_topk": [],
+    "contaminated_chunks_topn": [],
+    "trcr_topk": 0.0,
+    "trcr_topn": 0.0,
     "pipeline": "semantic_no_temporal_filtering"
   }
 ]

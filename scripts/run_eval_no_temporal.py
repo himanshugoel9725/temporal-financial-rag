@@ -10,10 +10,17 @@ PURPOSE:
     Same: index, metadata, embedding model, GPT-4 model, temperature, top-k, prompt, test cases
     Different: filter_by_time is NOT applied — all retrieved chunks go to GPT-4
 
+METRICS:
+    - Keyword coverage (same as run_eval.py)
+    - Temporal Retrieval Contamination Rate (TRCR):
+        TRCR = superseded chunks retrieved / total chunks retrieved
+        Measured at two levels:
+            TRCR-K: across full top-K retrieval (10 chunks)
+            TRCR-N: across top-N sent to GPT-4 (5 chunks)
+
 OUTPUT:
-    - Per-question: matched/missing keywords + coverage score
-    - Per-question: retrieved_metadata for contamination analysis
-    - Overall: total coverage percentage
+    - Per-question: coverage + TRCR at both levels + retrieved metadata audit
+    - Overall: average coverage + average TRCR
     - Saves to output/eval_no_temporal_results.json
 
 USAGE:
@@ -176,28 +183,37 @@ def run_single_query(query):
     # ⚠️ ABLATION: No temporal filtering — use all retrieved chunks
     valid = retrieved
 
-    # 4. Detect contamination in what we're about to send to GPT-4
-    contam_count, contam_details = detect_contamination(
-        valid[:TOP_N_FOR_GPT], target_date
-    )
+    # 4. Detect contamination at BOTH levels:
+    #    - top-K (full retrieval set, 10 chunks)
+    #    - top-N (what we send to GPT-4, 5 chunks)
+    contam_topk_count, contam_topk_details = detect_contamination(valid, target_date)
+    contam_topn_count, contam_topn_details = detect_contamination(valid[:TOP_N_FOR_GPT], target_date)
 
-    # 5. Build retrieved_metadata for audit
-    retrieved_metadata = [
+    # 5. Build retrieved_metadata for full top-K audit
+    retrieved_metadata_topk = [
         {
             "chunk_id": c.get("chunk_id"),
             "source_pdf": c.get("source_pdf"),
             "effective_date": c.get("effective_date"),
             "superseded_on": c.get("superseded_on"),
         }
-        for c in valid[:TOP_N_FOR_GPT]
+        for c in valid[:TOP_K]
     ]
 
+    # TRCR = contaminated chunks / total retrieved at each level
+    trcr_topk = contam_topk_count / min(TOP_K, len(valid)) if valid else 0
+    trcr_topn = contam_topn_count / min(TOP_N_FOR_GPT, len(valid)) if valid else 0
+
     if not valid:
-        return "(No chunks retrieved)", {}, target_date, retrieved_metadata, contam_count, contam_details
+        return ("(No chunks retrieved)", {}, target_date,
+                retrieved_metadata_topk, contam_topk_count, contam_topk_details,
+                contam_topn_count, contam_topn_details, trcr_topk, trcr_topn)
 
     # 6. GPT-4 answer (identical prompt, model, temperature)
     answer, sources = answer_with_gpt(query, valid[:TOP_N_FOR_GPT])
-    return answer, sources, target_date, retrieved_metadata, contam_count, contam_details
+    return (answer, sources, target_date,
+            retrieved_metadata_topk, contam_topk_count, contam_topk_details,
+            contam_topn_count, contam_topn_details, trcr_topk, trcr_topn)
 
 
 def check_keywords(answer, expected_keywords):
@@ -231,7 +247,8 @@ def main():
     results = []
     total_found = 0
     total_expected = 0
-    total_contaminated = 0
+    total_contaminated_topk = 0
+    total_contaminated_topn = 0
 
     for idx, case in enumerate(test_cases):
         question = case["question"]
@@ -240,7 +257,9 @@ def main():
         print(f"\n🔍 Test {idx+1}/{len(test_cases)}: {question}")
 
         # Run pipeline (no temporal filtering)
-        answer, sources, target_date, retrieved_meta, contam_count, contam_details = \
+        (answer, sources, target_date,
+         retrieved_meta, contam_topk, contam_topk_details,
+         contam_topn, contam_topn_details, trcr_topk, trcr_topn) = \
             run_single_query(question)
 
         # Check keywords
@@ -249,7 +268,8 @@ def main():
 
         total_found += len(found)
         total_expected += len(expected)
-        total_contaminated += contam_count
+        total_contaminated_topk += contam_topk
+        total_contaminated_topn += contam_topn
 
         # Display results
         if target_date:
@@ -257,14 +277,16 @@ def main():
         print(f"   ✅ Found:   {found}")
         print(f"   ❌ Missing: {missing}")
         print(f"   📊 Coverage: {len(found)}/{len(expected)} ({coverage:.0%})")
-        if contam_count > 0:
-            print(f"   ⚠️  Contaminated chunks: {contam_count}/{TOP_N_FOR_GPT}")
-        else:
-            print(f"   ✅ No contamination detected")
+        print(f"   🔬 TRCR top-K: {trcr_topk:.0%} ({contam_topk}/{TOP_K} superseded in retrieval)")
+        print(f"   🔬 TRCR top-N: {trcr_topn:.0%} ({contam_topn}/{TOP_N_FOR_GPT} superseded in GPT context)")
+        if contam_topk > 0:
+            print(f"   ⚠️  Contaminated chunks in top-K:")
+            for c in contam_topk_details:
+                print(f"      → {c['chunk_id']} | {c['source_pdf']} | superseded: {c['superseded_on']}")
         print(f"\n   💬 Answer preview: {answer[:200]}...")
         print("-" * 80)
 
-        # Store for JSON export (with retrieved_metadata for audit)
+        # Store for JSON export (with TRCR at both levels)
         results.append({
             "question": question,
             "expected_keywords": expected,
@@ -275,8 +297,12 @@ def main():
             "answer": answer,
             "sources": sources,
             "retrieved_metadata": retrieved_meta,
-            "contamination_count": contam_count,
-            "contaminated_chunks": contam_details,
+            "contamination_topk": contam_topk,
+            "contamination_topn": contam_topn,
+            "contaminated_chunks_topk": contam_topk_details,
+            "contaminated_chunks_topn": contam_topn_details,
+            "trcr_topk": trcr_topk,
+            "trcr_topn": trcr_topn,
             "pipeline": "semantic_no_temporal_filtering",
         })
 
@@ -285,17 +311,24 @@ def main():
     # ========================================================================
 
     overall = total_found / total_expected if total_expected else 0
+    n_queries = len(test_cases)
+    avg_trcr_topk = sum(r["trcr_topk"] for r in results) / n_queries if n_queries else 0
+    avg_trcr_topn = sum(r["trcr_topn"] for r in results) / n_queries if n_queries else 0
+
     print("\n" + "=" * 80)
     print("📊 ABLATION EVALUATION SUMMARY (Temporal Filtering OFF)")
     print("=" * 80)
-    print(f"   Total test cases:       {len(test_cases)}")
+    print(f"   Total test cases:       {n_queries}")
     print(f"   Keywords matched:       {total_found}/{total_expected} ({overall:.0%})")
-    print(f"   Total contaminated:     {total_contaminated} chunks across all queries")
+    print(f"   Contaminated (top-K):   {total_contaminated_topk} chunks across all queries")
+    print(f"   Contaminated (top-N):   {total_contaminated_topn} chunks across all queries")
+    print(f"   Avg TRCR (top-K):       {avg_trcr_topk:.1%}")
+    print(f"   Avg TRCR (top-N):       {avg_trcr_topn:.1%}")
     print(f"   Per-question scores:")
     for i, r in enumerate(results):
         emoji = "✅" if r["coverage"] >= 0.6 else "⚠️" if r["coverage"] >= 0.3 else "❌"
-        contam = f" | ⚠️ {r['contamination_count']} contaminated" if r["contamination_count"] > 0 else ""
-        print(f"     {emoji} Q{i+1}: {r['coverage']:.0%}{contam} — {r['question'][:55]}...")
+        trcr_str = f" | TRCR-K={r['trcr_topk']:.0%} TRCR-N={r['trcr_topn']:.0%}"
+        print(f"     {emoji} Q{i+1}: {r['coverage']:.0%}{trcr_str} — {r['question'][:50]}...")
     print("=" * 80)
 
     # Save full results
