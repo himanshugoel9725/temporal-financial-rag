@@ -17,8 +17,8 @@
       "self-declaration"
     ],
     "coverage": 0.0,
-    "temporal_anchor": "2022-03-11T00:00:00",
-    "answer": "I'm sorry, but the provided context chunks do not contain specific information about the KYC norms for individual accounts as of March 2022.",
+    "temporal_anchor": "2022-03-21T00:00:00",
+    "answer": "I'm sorry, but the context provided does not contain specific information on the KYC norms for individual accounts as of March 2022.",
     "sources": {
       "[1]": {
         "chunk_id": "MD_KYC_2015_3315",
@@ -69,7 +69,7 @@
     ],
     "coverage": 0.3333333333333333,
     "temporal_anchor": null,
-    "answer": "The limit for LRS remittances without PAN requirement is USD 1,000 or equivalent into the account and a cap of rupees fifty thousand [1][2].",
+    "answer": "The limit for LRS remittances without PAN requirement is up to USD 1,000 or equivalent into the account and a cap of rupees fifty thousand [1][2].",
     "sources": {
       "[1]": {
         "chunk_id": "MD_KYC_2015_3714",
@@ -121,7 +121,7 @@
       "updated"
     ],
     "coverage": 0.75,
-    "temporal_anchor": "2016-02-11T00:00:00",
+    "temporal_anchor": "2016-02-21T00:00:00",
     "answer": "The provided context does not contain information about whether the 2016 KYC Master Direction was still in force in 2022.",
     "sources": {
       "[1]": {
@@ -171,7 +171,7 @@
     ],
     "missing_keywords": [],
     "coverage": 1.0,
-    "temporal_anchor": "2020-01-11T00:00:00",
+    "temporal_anchor": "2020-01-21T00:00:00",
     "answer": "I'm sorry, but the information provided does not specify which FEMA circular was superseded in January 2020.",
     "sources": {
       "[1]": {
@@ -223,8 +223,8 @@
       "Business Correspondent"
     ],
     "coverage": 0.0,
-    "temporal_anchor": "2021-05-11T00:00:00",
-    "answer": "I'm sorry, but the provided context chunks do not contain any information about changes made to the KYC norms in the May 2021 update. Please provide the relevant information or context for a comprehensive answer.",
+    "temporal_anchor": "2021-05-21T00:00:00",
+    "answer": "I'm sorry, but the provided context chunks do not contain information about changes made to the KYC norms in May 2021 update.",
     "sources": {
       "[1]": {
         "chunk_id": "MD_KYC_2015_3137",
@@ -274,7 +274,7 @@
     "missing_keywords": [],
     "coverage": 1.0,
     "temporal_anchor": null,
-    "answer": "I'm sorry, but the specific content of paragraph 23 of the 2016 KYC Master Direction is not provided in the context chunks.",
+    "answer": "I'm sorry, but the information provided does not include the content of paragraph 23 of the 2016 KYC Master Direction. Please provide the relevant information for a comprehensive response.",
     "sources": {
       "[1]": {
         "chunk_id": "MD_KYC_2015_026",
@@ -326,8 +326,8 @@
       "2020"
     ],
     "coverage": 0.75,
-    "temporal_anchor": "2019-02-11T00:00:00",
-    "answer": "I'm sorry, but the provided context does not contain specific information about the key amendments in ECB (External Commercial Borrowings) guidelines between 2019 and 2023. Please provide more relevant information.",
+    "temporal_anchor": "2019-02-21T00:00:00",
+    "answer": "I'm sorry, but the provided context does not contain specific information about the key amendments in ECB guidelines between 2019 and 2023.",
     "sources": {
       "[1]": {
         "chunk_id": "MD_PSL_2023_4158",
@@ -354,9 +354,64 @@
         "superseded_on": null
       },
       "[5]": {
-        "chunk_id": "MD_PSL_2023_4312",
-        "source_pdf": "MDPSL803EE903174E4C85AFA14C335A5B0909.txt",
-        "effective_date": "2023-07-01",
+        "chunk_id": "NBFC_NonDeposit_2020_057",
+        "source_pdf": "MSN2101201955C8614755C3484DBA9AFD672967EC68.txt",
+        "effective_date": "2020-04-01",
+        "superseded_on": null
+      }
+    },
+    "pipeline": "baseline_fixed_size"
+  },
+  {
+    "question": "What are the VRR investment requirements for FPIs in debt markets as of October 2022?",
+    "expected_keywords": [
+      "VRR",
+      "FPI",
+      "retention",
+      "Committed Portfolio Size",
+      "allotment"
+    ],
+    "found_keywords": [
+      "VRR",
+      "FPI"
+    ],
+    "missing_keywords": [
+      "retention",
+      "Committed Portfolio Size",
+      "allotment"
+    ],
+    "coverage": 0.4,
+    "temporal_anchor": "2022-10-21T00:00:00",
+    "answer": "I'm sorry, but the provided context does not contain specific information about the VRR investment requirements for FPIs in debt markets as of October 2022.",
+    "sources": {
+      "[1]": {
+        "chunk_id": "APDIR_18_2019_096",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2019-03-13",
+        "superseded_on": null
+      },
+      "[2]": {
+        "chunk_id": "APDIR_18_2019_047",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2019-03-13",
+        "superseded_on": null
+      },
+      "[3]": {
+        "chunk_id": "APDIR_18_2019_092",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2019-03-13",
+        "superseded_on": null
+      },
+      "[4]": {
+        "chunk_id": "APDIR_18_2019_103",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2019-03-13",
+        "superseded_on": null
+      },
+      "[5]": {
+        "chunk_id": "APDIR_18_2019_053",
+        "source_pdf": "APDIR187VRR1BB1700685F042D1A4F868415C6C91F5.txt",
+        "effective_date": "2019-03-13",
         "superseded_on": null
       }
     },
