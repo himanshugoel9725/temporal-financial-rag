@@ -15,9 +15,15 @@ __pycache__/
 # PDF source documents (too large for git)
 data/*.pdf
 
-# Vision cache (can be regenerated, costs $$ to re-run though)
-# Uncomment the next line if you do NOT want to track cached text
-# output/vision_texts/
+# Generated outputs (can be regenerated from source)
+output/*.jsonl
+output/*.json
+output/*.tsv
+output/chunks/
+output/vision_texts/
+
+# Generated figures
+artifacts/*.png
 
 # Byte-compiled
 *.egg-info/

@@ -19,7 +19,6 @@ Tables (printed to terminal + saved as LaTeX):
     table3_aggregate.tex        — Aggregate metrics
 
 USAGE:
-    cd /Users/himanshugoel/Documents/graph
     conda run -n graph-env --no-capture-output python scripts/generate_paper_figures.py
 """
 

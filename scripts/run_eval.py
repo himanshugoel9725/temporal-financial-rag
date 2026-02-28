@@ -23,7 +23,6 @@ OUTPUT:
     - Saves full results to output/eval_results.json for research paper
 
 USAGE:
-    cd /Users/himanshugoel/Documents/graph
     conda run -n graph-env --no-capture-output python scripts/run_eval.py
 """
 

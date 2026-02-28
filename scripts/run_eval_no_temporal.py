@@ -24,7 +24,6 @@ OUTPUT:
     - Saves to output/eval_no_temporal_results.json
 
 USAGE:
-    cd /Users/himanshugoel/Documents/graph
     conda run -n graph-env --no-capture-output python scripts/run_eval_no_temporal.py
 """
 

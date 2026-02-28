@@ -12,7 +12,6 @@ Produces:
     - Terminal summary with TABLE 1 (Coverage) and TABLE 2 (TRCR Contamination)
 
 USAGE:
-    cd /Users/himanshugoel/Documents/graph
     conda run -n graph-env --no-capture-output python scripts/compare_ablation.py
 """
 
